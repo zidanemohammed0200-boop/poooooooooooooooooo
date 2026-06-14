@@ -1,0 +1,6 @@
+{
+  "name": "BacAlgerie Platform",
+  "description": "منصة تعليمية متكاملة لطلاب البكالوريا، توفر مكتبة رقمية، اختبارات تفاعلية، ساحة نقاش مشتركة، ولوحة تحكم أمنية تفاعلية لعرض آليات الحماية ومعالجة الأخطاء.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
